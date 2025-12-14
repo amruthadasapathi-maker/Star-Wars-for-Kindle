@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Star Wars Text Movie (ES5)</title>
+    </head>
+<body>
+    <div id="movie-screen">Loading...</div>
+    <script type="text/javascript" src="polyfill.js"></script> 
+    <script type="text/javascript" src="movie.js"></script>
+<style>
+    /* Styles to make the text cinematic */
+    body {
+        font-family: monospace; /* Use a fixed-width font */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        overflow: hidden;
+    }
+    
+    
+    #movie-screen {
+        white-space: pre; /* Essential: Preserves all line breaks and spaces */
+        font-size: 14px;
+        text-align: center;
+    }
+</style>
+</body>
+</html>
