@@ -10,3 +10,4 @@ The screen is now HUGE.To view the parts of the frame that are cut off/not visib
 I am working on enabling audio for the movie via bluetooth. So be on the look out for that.
 <h1>Credits</h1>
 Special thanks to @Penguins for answering my dumb questions and also for Illusion
+Also this animation was originally painstakingly made by Simon Jansen in 1997. This animation can also be viewed on terminal by using a telnet prompt.
