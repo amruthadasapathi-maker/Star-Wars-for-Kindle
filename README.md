@@ -3,6 +3,9 @@ Just drag StarWars and StarWars.sh to the documents folder on your kindle
 <h1>Update V1.2!!</h1>
 Rendering bugs are 100% fixed !
 Now the scriplet has a cover
-Screen is now HUGE. To view the parts of the frame that are cut off/not visible please use the right and left scroll buttons
+<br>
+The screen is now HUGE.
+<br>
+To view the parts of the frame that are cut off/not visible please use the right and left scroll buttons
 <h1>Credits</h1>
-Special thanks to @Penguins for answeringmy dumb questions and also for Illusion
+Special thanks to @Penguins for answering my dumb questions and also for Illusion
