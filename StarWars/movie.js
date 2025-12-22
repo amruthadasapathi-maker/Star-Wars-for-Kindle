@@ -1,5 +1,5 @@
 var LINES_PER_FRAME = 14;
-var DELAY_BASE = 100; 
+var DELAY_BASE = 85; 
 var FILE_PATH = 'file:///mnt/us/documents/StarWars/starwars.txt';
 var screenEl = document.getElementById('movie-screen');
 
